@@ -2,6 +2,7 @@
 ### Current Project State: 
 _First solution - Needs code comments, refactoring assessment and improved documentation._
 
+### Project Overview:
 This project contains a Watson Dialog service communication class as well as an example c# MVC controller//view bundle.
 
 The class gives you access to the commands provided by the java and node.js wrapper but for those of us that need/want this in a c# environment.  
