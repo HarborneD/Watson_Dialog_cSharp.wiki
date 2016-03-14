@@ -1,5 +1,6 @@
 # Watson Dialog c# Wrapper
-### Current Project State: ### First solution - Needs code comments, refactoring assessment and improved documentation.
+### Current Project State: 
+_First solution - Needs code comments, refactoring assessment and improved documentation._
 
 This project contains a Watson Dialog service communication class as well as an example c# MVC controller//view bundle.
 
