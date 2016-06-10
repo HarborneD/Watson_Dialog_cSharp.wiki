@@ -7,7 +7,7 @@ This project contains a Watson Dialog service communication class as well as an 
 
 The class gives you access to the commands provided by the java and node.js wrapper but for those of us that need/want this in a c# environment.  
 
-The controller and view examples are basic.Also some actions would likely be moved to other areas/controllers for security or functionality benefits. This is intended to provide a working examples that once added to your project provides
+The controller and view examples are basic and some actions would likely be moved to other areas/controllers for security or functionality benefits. They are intended to provide working examples, that once added to your project provide:
 * An area to upload an XML file (including the usual CRUD actions)
 * A basic conversation window
 
